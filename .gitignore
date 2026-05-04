@@ -1,0 +1,11 @@
+.env
+.venv/
+venv/
+.DS_Store
+__pycache__/
+*.py[cod]
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.pt

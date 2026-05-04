@@ -1,0 +1,16 @@
+# Optional dev Postgres for PostgreSQL BI. Start: docker compose up -d
+# SHOPSIGHT_DATABASE_URL=postgresql+psycopg2://shopsight:shopsight@127.0.0.1:5433/shopsight
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: shopsight
+      POSTGRES_PASSWORD: shopsight
+      POSTGRES_DB: shopsight
+    ports:
+      - "5433:5432"
+    volumes:
+      - shopsight_pg:/var/lib/postgresql/data
+
+volumes:
+  shopsight_pg:
